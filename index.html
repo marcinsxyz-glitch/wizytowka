@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kolorowe Kwadraty</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #222222;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .kontener {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        main {
+            width: 300px;
+            height: 300px;
+            background-color: #ff595e;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        main img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        aside {
+            width: 300px;
+            height: 300px;
+            background-color: #ffca3a;
+            color: #222222;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            width: 620px;
+            max-width: 100%;
+            height: 100px;
+            background-color: #8ac926;
+            color: #222222;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="kontener">
+        <main>
+            <img src="zdjecie.jpg" alt="Jedyne zdjęcie">
+        </main>
+
+        <aside>
+            Panel boczny (ASIDE)
+        </aside>
+    </div>
+
+    <footer>
+        Stopka strony (FOOTER)
+    </footer>
+
+</body>
+</html>
